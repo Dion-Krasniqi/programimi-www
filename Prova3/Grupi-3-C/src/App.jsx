@@ -23,7 +23,7 @@ export default function App() {
         <p>Totali:{shpenzimet}</p>
     </div>
     <label >Kategoria 
-      <select value={value} onChange={()=>}>
+      <select value={value} onChange={onChange}>
         <option>Të gjitha</option><option>Ushqim</option><option>Transport</option>
         <option>Studime</option><option>Argëtim</option>
       </select></label>
